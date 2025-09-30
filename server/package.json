@@ -4,7 +4,9 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "export-db": "node ../scripts/export-database.js",
+    "import-db": "node ../scripts/import-database.js"
   },
   "keywords": [],
   "author": "",
